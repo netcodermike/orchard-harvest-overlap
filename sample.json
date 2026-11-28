@@ -1,0 +1,23 @@
+{
+  "crew_capacity_bins_per_day": 10,
+  "blocks": [
+    {
+      "block": "Gala North",
+      "start": "2026-09-04",
+      "end": "2026-09-06",
+      "bins_per_day": 7
+    },
+    {
+      "block": "Honeycrisp East",
+      "start": "2026-09-06",
+      "end": "2026-09-09",
+      "bins_per_day": 8
+    },
+    {
+      "block": "Pear Row",
+      "start": "2026-09-07",
+      "end": "2026-09-08",
+      "bins_per_day": 6
+    }
+  ]
+}

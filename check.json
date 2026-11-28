@@ -1,0 +1,35 @@
+{
+  "command": [
+    "{python}",
+    "app.py"
+  ],
+  "expected": {
+    "crew_capacity_bins_per_day": 10,
+    "peak_bins_per_day": 15,
+    "over_capacity_days": 3,
+    "overload_windows": [
+      {
+        "start": "2026-09-06",
+        "end": "2026-09-06",
+        "days": 1,
+        "bins_per_day": 15,
+        "excess_bins_per_day": 5,
+        "blocks": [
+          "Gala North",
+          "Honeycrisp East"
+        ]
+      },
+      {
+        "start": "2026-09-07",
+        "end": "2026-09-08",
+        "days": 2,
+        "bins_per_day": 14,
+        "excess_bins_per_day": 4,
+        "blocks": [
+          "Honeycrisp East",
+          "Pear Row"
+        ]
+      }
+    ]
+  }
+}
