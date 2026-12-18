@@ -60,6 +60,7 @@ def analyze(payload):
                             "days": duration, "bins_per_day": load,
                             "excess_bins_per_day": load - limit, "blocks": sorted(active)})
     return {"crew_capacity_bins_per_day": limit, "peak_bins_per_day": peak,
+            "total_excess_bins": sum(w["days"] * w["excess_bins_per_day"] for w in windows),
             "over_capacity_days": days_over, "overload_windows": windows}
 
 if __name__ == "__main__":
@@ -68,7 +69,7 @@ if __name__ == "__main__":
     import sys
     try:
         path, = sys.argv[1:]
-        result = analyze(json.loads(Path(path).read_text(encoding="utf-8")))
+        result = analyze(json.loads(Path(path).read_text(encoding="utf-8-sig")))
         print(json.dumps(result, ensure_ascii=True, allow_nan=False))
     except (OSError, ValueError, TypeError, KeyError, AttributeError, OverflowError) as error:
         print(f"Invalid input: {error}", file=sys.stderr)

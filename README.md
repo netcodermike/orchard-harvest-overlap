@@ -19,3 +19,7 @@ For each block, enter inclusive ISO dates and an estimated number of bins per ac
 ## Verify
 
 Run `python check.py` with Python 3.11 or newer after the build step when applicable. The check verifies the bundled scenario and confirms that an invalid input returns an error.
+
+## Report field `total_excess_bins`
+
+Sum the extra bins beyond daily crew capacity across all overload windows. JSON input supports UTF-8 with or without a byte order mark.
